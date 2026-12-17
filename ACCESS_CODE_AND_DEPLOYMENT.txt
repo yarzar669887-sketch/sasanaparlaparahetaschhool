@@ -1,0 +1,14 @@
+LOCAL ACCESS CODE SETUP
+======================
+
+This project is configured for local development by default.
+
+1. Install and start MongoDB locally.
+2. Copy .env.example to .env in this project folder.
+3. Change ADMIN_ACCESS_CODE and USER_ACCESS_CODE in .env to your own values. If you do not create a .env file, the local fallback codes are admin123 (Admin) and school123 (User).
+4. Run npm install, then npm start.
+5. Open http://localhost:3000
+
+The default local database is mongodb://127.0.0.1:27017/sasanaparla_school_db.
+No cloud database or hosted Access Code service is required for local testing.
+Do not use the example access codes on a public/production website.

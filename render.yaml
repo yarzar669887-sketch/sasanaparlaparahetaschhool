@@ -1,0 +1,21 @@
+# Render အတွက် အခြေခံ Deploy Blueprint
+# Render Dashboard တွင် Blueprint အသုံးပြုပြီး Environment Variable လျှို့ဝှက်တန်ဖိုးများ ဖြည့်ပါ။
+services:
+  - type: web
+    name: sasanaparla-school
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_ACCESS_CODE
+        sync: false
+      - key: USER_ACCESS_CODE
+        sync: false

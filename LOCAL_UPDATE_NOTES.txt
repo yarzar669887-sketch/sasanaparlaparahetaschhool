@@ -1,0 +1,6 @@
+Local update notes
+- Monk and nun records now use exactly four fields: ဘွဲ့အမည်, ဝါတော်, အဖအမည်, နေရပ်လိပ်စာ.
+- Public monk/nun tables display those same four fields.
+- Admin dashboard Other tools are placed below Data Visibility Control.
+- Existing uploaded images and the school logo are retained because existing records/pages may reference them.
+- No Render or GitHub deployment configuration has been added.
